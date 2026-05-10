@@ -61,7 +61,7 @@ function Dashboard() {
     try {
 
       const response = await fetch(
-        "http://127.0.0.1:8000/dashboard/stats"
+        "https://trace-backend-gsgw.onrender.com/dashboard/stats"
       );
 
       const data = await response.json();

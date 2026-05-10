@@ -113,7 +113,7 @@ function Transport() {
     try {
 
       const response = await fetch(
-        "http://127.0.0.1:8000/all-batches"
+        "https://trace-backend-gsgw.onrender.com/all-batches"
       );
 
       const data =
@@ -169,7 +169,7 @@ function Transport() {
       setLoading(true);
 
       const response = await fetch(
-        `http://127.0.0.1:8000/trace/${customBatch}`
+        `https://trace-backend-gsgw.onrender.com/trace/${customBatch}`
       );
 
       const data =
@@ -260,7 +260,7 @@ function Transport() {
       setLoading(true);
 
       const response = await fetch(
-        "http://127.0.0.1:8000/transport",
+        "https://trace-backend-gsgw.onrender.com/transport",
         {
           method: "POST",
 

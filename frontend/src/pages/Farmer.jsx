@@ -123,7 +123,7 @@ function Farmer() {
     try {
 
       const response = await fetch(
-        "http://127.0.0.1:8000/all-batches"
+        "https://trace-backend-gsgw.onrender.com/all-batches"
       );
 
       const data =
@@ -194,7 +194,7 @@ function Farmer() {
 
       const productResponse =
         await fetch(
-          "http://127.0.0.1:8000/products",
+          "https://trace-backend-gsgw.onrender.com/products",
           {
             method: "POST",
 
@@ -230,7 +230,7 @@ function Farmer() {
       // FARMER
 
       await fetch(
-        "http://127.0.0.1:8000/farmer",
+        "https://trace-backend-gsgw.onrender.com/farmer",
         {
           method: "POST",
 

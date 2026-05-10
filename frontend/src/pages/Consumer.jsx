@@ -41,7 +41,7 @@ function Consumer() {
     try {
 
       const response = await fetch(
-        `http://127.0.0.1:8000/trace/${batchNumber}`
+        `https://trace-backend-gsgw.onrender.com/trace/${batchNumber}`
       );
 
       const data =

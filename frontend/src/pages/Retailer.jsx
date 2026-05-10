@@ -110,7 +110,7 @@ function Retailer() {
     try {
 
       const response = await fetch(
-        "http://127.0.0.1:8000/all-batches"
+        "https://trace-backend-gsgw.onrender.com/all-batches"
       );
 
       const data =
@@ -166,7 +166,7 @@ function Retailer() {
       setLoading(true);
 
       const response = await fetch(
-        `http://127.0.0.1:8000/trace/${customBatch}`
+        `https://trace-backend-gsgw.onrender.com/trace/${customBatch}`
       );
 
       const data =
@@ -252,7 +252,7 @@ function Retailer() {
       setLoading(true);
 
       const response = await fetch(
-        "http://127.0.0.1:8000/retailer",
+        "https://trace-backend-gsgw.onrender.com/retailer",
         {
           method: "POST",
 
